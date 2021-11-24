@@ -1,2 +1,2 @@
 #Database logical model
-![Database logical Model](https://ibb.co/54ggC6T)
+![](https://i.ibb.co/54ggC6T/xd.png)
